@@ -82,6 +82,16 @@ git clone https://github.com/Ryo-Hunter/suzaku.git suzaku-v0.2
 
 ---
 
+## 平台相容性
+
+四神系統目前以 **Claude Code** 環境為主要設計目標。
+
+入口檔（`CLAUDE.md`）、行為規則、Hooks 腳本，都是 Claude Code 的機制。
+
+在其他 AI 開發環境（Cursor、Windsurf、VS Code Copilot 等）使用時，需要將觸發條件轉換為該平台的規則格式（例如 `.cursorrules`、`system prompt` 等）。各模組的底層邏輯與 Markdown 內容是通用的，只有入口機制需要適配。
+
+---
+
 ## 派發優先序
 
 當同一事件涉及多個模組時：

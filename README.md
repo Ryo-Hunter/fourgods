@@ -133,6 +133,40 @@ AI 的智能不是被靜態儲存，而是每次重新生成。四神系統保�
 
 ---
 
+## 使用教學
+
+### 場景一：我只想讓 AI 記住我是誰
+
+1. `git clone https://github.com/Ryo-Hunter/seiryu.git seiryu-v1.2`
+2. 在 `CLAUDE.md` 加一行：`多步任務開始時 → 先讀 seiryu-v1.2/CLAUDE.md`
+3. 告訴 AI：「請先讀 seiryu-v1.2/CLAUDE.md」
+4. AI 會自動建立使用者檔案、保存對話重點
+
+### 場景二：我擔心 AI 誤刪檔案或洩露資料
+
+1. `git clone https://github.com/Ryo-Hunter/genbu.git genbu-v0.1`
+2. 編輯 `genbu-v0.1/config/paths.md`，填入你的保護路徑
+3. 在 `CLAUDE.md` 加一行：`執行危險操作前 → 先讀 genbu-v0.1/CLAUDE.md`
+4. AI 在 git push、聯網、寫入記憶檔案前會自動檢查
+
+### 場景三：我要全部安裝
+
+按照上方「快速開始」的步驟 1-4 操作即可。全部裝完後，四神會透過事件派發自動協調，不需要你手動指揮每個模組。
+
+### 如果 AI 沒有主動觸發？
+
+直接告訴它：「請先讀 [模組名]/CLAUDE.md」。這是所有模組的通用入口。
+
+---
+
+## 支持這個專案
+
+如果四神系統對你有幫助，請給我們一顆星 -- 這對開源專案來說是最直接的支持。
+
+你的星星能幫助更多人發現這個專案，也讓我們有機會申請開源贊助來持續改進。
+
+---
+
 ## 授權
 
 MIT License

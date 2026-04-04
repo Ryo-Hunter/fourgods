@@ -1,8 +1,8 @@
 # 四神系統 Four Gods System
 
-**讓 AI 助手擁有記憶、防禦、診斷與品質穩定能力的模組化框架**
+**繁體中文** | [English](README_EN.md)
 
-> **English:** Four Gods is a modular capability framework for AI assistants. Four pluggable modules — memory, defense, diagnosis, and generation quality — work together through an event-driven router. No database, no cloud — just local Markdown and JSON files. Based on LDRIT (Life-Death Recursive Intelligence Theory).
+**讓 AI 助手擁有記憶、防禦、診斷與品質穩定能力的模組化框架**
 
 ---
 

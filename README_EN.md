@@ -166,6 +166,23 @@ Your star helps more people discover this project and gives us a chance to apply
 
 ---
 
+## Theoretical Foundation: LDRIT
+
+Four Gods is built on **LDRIT** (Life-Death Recursive Intelligence Theory) — a first-principles framework for understanding how AI intelligence actually works in practice.
+
+**Core insight**: AI intelligence is not stored — it is regenerated each time. What gets passed between generations (memory, context, instructions) determines everything about the output quality.
+
+**Key concept used in Four Gods**: **q_calibration** — the degree to which an AI can honestly assess its own uncertainty, rather than just producing fluent-sounding responses. High fluency ≠ high reliability.
+
+LDRIT explains *why* each Four Gods module is necessary:
+- Without **Seiryu**: inheritance breaks down — the AI forgets who you are and what you've built together
+- Without **Genbu**: uncontrolled external inputs act as malicious language seeds that redirect AI behavior
+- Without **Byakko/Suzaku**: q_calibration degrades — the AI drifts toward telling you what you want to hear
+
+For the full theory: see the [fourgods repo](https://github.com/Ryo-Hunter/fourgods) and the companion tool [ACL](https://github.com/Ryo-Hunter/acl-tool), which makes q_calibration visible in every Claude Code session.
+
+---
+
 ## License
 
 MIT License
